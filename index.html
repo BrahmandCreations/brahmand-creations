@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+< lang="en">
+<head>
+  
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#F5C542">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brahmand Creations</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080b14;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  padding: 45px 15px;
+  background: linear-gradient(135deg, #111a35, #35165a);
+  border-bottom: 2px solid #e5b83f;
+}
+
+.logo {
+  width: 85px;
+  height: 85px;
+  margin: auto;
+  border: 3px solid #f5c542;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f5c542;
+  font-size: 27px;
+  font-weight: bold;
+}
+
+header h1 {
+  color: #f5c542;
+  margin-top: 15px;
+  font-size: 30px;
+}
+
+header p {
+  color: #ddd;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 15px;
+  background: #121827;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f5c542;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.welcome {
+  text-align: center;
+  padding: 65px 15px;
+  background: linear-gradient(135deg, #172342, #25123e);
+  border-radius: 15px;
+  margin-top: 25px;
+}
+
+.welcome h2 {
+  color: #f5c542;
+  font-size: 28px;
+  margin: 12px;
+}
+
+.gold {
+  color: #f5c542;
+  font-weight: bold;
+}
+
+.section {
+  margin-top: 45px;
+  padding: 25px;
+  background: #111827;
+  border-radius: 15px;
+}
+
+.section h2 {
+  color: #f5c542;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1c263b;
+  padding: 22px;
+  border-radius: 13px;
+  border: 1px solid #34415c;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #f5c542;
+}
+
+.symbol {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  color: #f5c542;
+  margin-bottom: 10px;
+}
+
+.price {
+  color: #f5c542;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+button {
+  background: #f5c542;
+  color: #101522;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+button:hover {
+  background: white;
+}
+
+#details {
+  display: none;
+  min-height: 250px;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 15px;
+  background: #111827;
+  margin-top: 50px;
+  border-top: 2px solid #f5c542;
+  color: #ddd;
+}
+
+footer h2 {
+  color: #f5c542;
+}
+
+@media(max-width: 500px) {
+  header h1 {
+    font-size: 24px;
+  }
+
+  .welcome h2 {
+    font-size: 23px;
+  }
+
+  nav {
+    gap: 13px;
+    font-size: 14px;
+  }
+}
+</style>
+</head>
+
+<>
+
+<header>
+  <div class="logo">BHC</div>
+  <h1>BRAHMAND CREATIONS</h1>
+  <p>IMAGINE • CREATE • INSPIRE</p>
+  <p>A Universe of Creativity</p>
+</header>
+
+<nav>
+  <a href="#home" onclick="goHome()">Home</a>
+  <a href="#about">Introduction</a>
+  <a href="#content">Explore</a>
+</nav>
+
+<main class="container" id="home">
+
+<section class="welcome">
+  <p class="gold">WELCOME TO OUR WORLD</p>
+  <h2>Stories Beyond Imagination</h2>
+  <p>Discover books, manga, news and adventures.</p>
+  <button onclick="goExplore()">Explore Now</button>
+</section>
+
+<section id="about" class="section">
+  <h2>Introduction — Brahmand Creations</h2>
+
+  <p>
+    Brahmand Creations is a creative platform dedicated
+    to imagination, storytelling, books, manga and entertainment.
+  </p>
+
+  <br>
+
+  <p>
+    Our mission is to bring new ideas, unique stories
+    and creative projects to the world.
+  </p>
+
+  <br>
+
+  <p>
+    We believe every great idea can create a new universe
+    of possibilities.
+  </p>
+</section>
+
+<section id="content" class="section">
+  <h2>Explore Our Universe</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="symbol">📚</div>
+      <h3>Manga Details</h3>
+      <p>Discover our manga projects and upcoming stories.</p>
+      <button onclick="showPage('manga')">Explore</button>
+    </div>
+
+    <div class="card">
+      <div class="symbol">📰</div>
+      <h3>Book Current News</h3>
+      <p>Updates from the world of books.</p>
+      <button onclick="showPage('news')">Read More</button>
+    </div>
+
+    <div class="card">
+      <div class="symbol">📖</div>
+      <h3>The Book of Unbelievable Stories</h3>
+      <p>A collection of 10 imaginative stories.</p>
+      <p class="price">Price: ₹249</p>
+      <button onclick="showPage('book')">View Details</button>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🌋</div>
+      <h3>EXORD THE AVALANCHE</h3>
+      <p>Three Friends. One Team. Unlimited Adventures.</p>
+      <button onclick="showPage('exord')">Discover</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="details" class="section">
+  <button onclick="goHome()">← Back to Home</button>
+  <div id="pageContent"></div>
+</section>
+
+</main>
+
+<footer>
+  <h2>BRAHMAND CREATIONS</h2>
+  <p>Creating Ideas. Building Worlds.</p>
+  <p>© 2026 Brahmand Creations</p>
+</footer>
+
+<script>
+
+function goExplore() {
+  document.getElementById("content").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+function goHome() {
+  document.getElementById("details").style.display = "none";
+  document.getElementById("content").style.display = "block";
+  document.getElementById("about").style.display = "block";
+  document.querySelector(".welcome").style.display = "block";
+  document.getElementById("home").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+function showPage(page) {
+
+  const details = document.getElementById("details");
+  const content = document.getElementById("pageContent");
+
+  document.getElementById("content").style.display = "none";
+  document.getElementById("about").style.display = "none";
+  document.querySelector(".welcome").style.display = "none";
+
+  details.style.display = "block";
+
+  const pages = {
+
+    manga: `
+      <h2>Manga Details</h2>
+      <p>Welcome to the manga universe of Brahmand Creations.</p>
+      <br>
+      <h3>The Beginning of a Forgotten Era</h3>
+      <p>A new manga adventure is coming soon.</p>
+      <br>
+      <p>More exciting manga projects will be announced here.</p>
+    `,
+
+    news: `
+      <h2>Book Current News</h2>
+      <p>Welcome to our Book News section.</p>
+      <br>
+      <p>Explore updates, publishing news, new releases
+      and interesting developments from the world of books.</p>
+      <br>
+      <p>Latest updates coming soon!</p>
+    `,
+
+    book: `
+      <h2>The Book of Unbelievable Stories</h2>
+      <p>A collection of 10 imaginative and unforgettable stories.</p>
+      <br>
+      <h3>Discover a World of Imagination</h3>
+      <p>Enter a universe filled with mystery, adventure
+      and unbelievable experiences.</p>
+      <br>
+      <p class="price">Price: ₹249</p>
+      <p>Published by Yuva Publication.</p>
+    `,
+
+    exord: `
+      <h2>EXORD THE AVALANCHE</h2>
+      <p>Three Friends. One Team. Unlimited Adventures.</p>
+      <br>
+      <p>A special project featuring videos and adventures
+      of three friends.</p>
+      <br>
+      <p>More exciting updates coming soon!</p>
+    `
+
+  };
+
+  content.innerHTML = pages[page] || "<h2>Page not found</h2>";
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .then(() => console.log("App Ready!"))
+      .catch(error => console.log(error));
+  });
+}
+</script>
+  details.scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+</script>
+
+
+
+

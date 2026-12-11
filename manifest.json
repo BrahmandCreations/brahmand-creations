@@ -1,0 +1,12 @@
+
+{
+  "name": "Brahmand Creations",
+  "short_name": "Brahmand",
+  "description": "A Universe of Creativity, Books, Manga and Stories",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080B14",
+  "theme_color": "#F5C542"
+}
